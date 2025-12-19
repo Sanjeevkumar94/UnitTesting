@@ -46,7 +46,8 @@ dependencies {
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
+    implementation(libs.lifecycle.viewmodel.ktx)
+    testImplementation(libs.kotlinx.coroutines.test)
 
-    testImplementation(libs.mockito.core)
-    testImplementation(libs.mockito.kotlin)
+
 }
