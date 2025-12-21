@@ -1,6 +1,7 @@
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
+    kotlin("kapt")
 }
 
 android {
@@ -46,8 +47,29 @@ dependencies {
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
+
+
+
+    testImplementation(libs.arch.core.testing)
+    androidTestImplementation(libs.arch.core.testing)
+
+    implementation(libs.retrofit)
+    implementation(libs.okhttp)
+    implementation(libs.logging.interceptor)
+    implementation(libs.converter.gson)
+    implementation(libs.gson)
+
+    implementation(libs.coroutines.core)
+    implementation(libs.coroutines.android)
+    testImplementation(libs.coroutines.test)
+
     implementation(libs.lifecycle.viewmodel.ktx)
-    testImplementation(libs.kotlinx.coroutines.test)
+
+    implementation(libs.glide)
+    kapt(libs.glide.compiler)
+
+    testImplementation(libs.mockwebserver)
+    testImplementation(libs.mockito.core)
 
 
 }
