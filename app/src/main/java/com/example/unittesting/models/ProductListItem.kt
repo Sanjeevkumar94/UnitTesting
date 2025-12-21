@@ -7,7 +7,7 @@ data class ProductListItem(
     val description: String,
     val category: String,
     val image: String,
-    val rating: Rating
+    var ratting: Rating?
 )
 
 data class Rating(
