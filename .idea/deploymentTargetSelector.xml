@@ -2,16 +2,13 @@
 <project version="4">
   <component name="deploymentTargetSelector">
     <selectionStates>
-      <SelectionState runConfigName="testEmail_expectedCorrect()">
-        <option name="selectionMode" value="DROPDOWN" />
-      </SelectionState>
       <SelectionState runConfigName="app">
         <option name="selectionMode" value="DROPDOWN" />
       </SelectionState>
-      <SelectionState runConfigName="insertQuotes_expectedSingleQuote()">
+      <SelectionState runConfigName="getDemo()">
         <option name="selectionMode" value="DROPDOWN" />
       </SelectionState>
-      <SelectionState runConfigName="delete_ExpectedZero()">
+      <SelectionState runConfigName="flow_testing()">
         <option name="selectionMode" value="DROPDOWN" />
       </SelectionState>
     </selectionStates>
