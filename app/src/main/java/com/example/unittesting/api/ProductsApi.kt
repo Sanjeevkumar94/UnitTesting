@@ -6,6 +6,6 @@ import retrofit2.http.GET
 
 interface ProductsApi {
 
-        @GET("/products")
+    @GET("/products")
     suspend fun getProducts(): Response<List<ProductListItem>>
 }
